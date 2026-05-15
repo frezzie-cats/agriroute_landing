@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriRoute | Affordable Shared-Truck Logistics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-green: #2E7D32;
+            --accent-green: #4CAF50;
+            --dark-bg: #1b262c;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary-green) !important;
+            font-size: 1.5rem;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://static.vecteezy.com/system/resources/previews/059/350/734/large_2x/a-truck-loaded-with-rice-bags-on-a-vibrant-green-field-under-sunlight-photo.jpg') center/cover;
+            color: white;
+            padding: 140px 0;
+            /* Optional: subtle parallax effect */
+            background-attachment: fixed;
+        }
+        .btn-primary {
+            background-color: var(--primary-green);
+            border-color: var(--primary-green);
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+        .btn-primary:hover {
+            background-color: var(--accent-green);
+            border-color: var(--accent-green);
+        }
+        .btn-outline-light {
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+        .feature-card {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .cta-section {
+            background-color: var(--primary-green);
+            color: white;
+            padding: 80px 0;
+        }
+        footer {
+            background-color: var(--dark-bg);
+            color: #ccc;
+            padding: 40px 0 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-truck"></i> AgriRoute</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#features">How it Works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dispatchers">For Dispatchers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Support</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <span class="badge bg-success mb-3 px-3 py-2 fs-6">Built for Caraga's Farmers</span>
+                    <h1 class="display-4 fw-bold mb-4">Affordable shared-truck logistics for smallholders.</h1>
+                    <p class="lead mb-5">Stop paying the "viajero" tax. Connect directly with local truck dispatchers, share space with nearby farmers, and cut your freight costs in half using our accessible mobile platform.</p>
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="#contact" class="btn btn-primary btn-lg"><i class="bi bi-phone"></i> Download the App</a>
+                        <a href="#features" class="btn btn-outline-light btn-lg"><i class="bi bi-info-circle"></i> Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Why Choose AgriRoute?</h2>
+                <p class="text-muted">Designed specifically to bridge the digital divide in rural agriculture.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card feature-card card-body text-center p-4">
+                        <i class="bi bi-people-fill feature-icon"></i>
+                        <h4 class="fw-bold">Shared Cargo Space</h4>
+                        <p class="text-muted mb-0">Don't pay "pakyaw" rates for a half-empty truck. We pool your harvest with others in your barangay so you only pay for the space you use.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card card-body text-center p-4">
+                        <i class="bi bi-chat-text-fill feature-icon"></i>
+                        <h4 class="fw-bold">Offline SMS Booking</h4>
+                        <p class="text-muted mb-0">No internet in the field? No problem. Use our in-app SMS simulation or our standard telecom gateway to book a truck using basic text messaging.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card feature-card card-body text-center p-4">
+                        <i class="bi bi-shield-check feature-icon"></i>
+                        <h4 class="fw-bold">No Middleman Tax</h4>
+                        <p class="text-muted mb-0">Keep the profit you earned. We connect you directly to verified local dispatchers, completely bypassing the traditional predatory middlemen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://www.goodneighbors.ph/sites/default/files/stories%20and%20news/A7406937-2-1024x576.jpeg" alt="Farmers gathering" class="img-fluid rounded shadow-lg">
+                </div>
+                <div class="col-lg-6 px-lg-5">
+                    <h2 class="fw-bold mb-4">Supported by Your Local Community</h2>
+                    <p class="lead">We believe technology shouldn't be intimidating. That is why we partner directly with the people you already trust.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Barangay Integration:</strong> Register easily at your local barangay hall.</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Agri-Coop Partnerships:</strong> Get face-to-face assistance from your cooperative leaders.</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Local Radio Updates:</strong> Hear about successful matches on local AM stations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dispatchers" class="cta-section text-center">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-3">Own a Truck in Butuan?</h2>
+            <p class="lead mb-4">Stop driving empty backhauls. Subscribe to our B2B Web Dashboard for PHP 500/month and get guaranteed, pooled harvest routes.</p>
+            <a href="#contact" class="btn btn-light btn-lg fw-bold text-success px-5">Join as a Dispatcher</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3"><i class="bi bi-truck text-success"></i> AgriRoute</h5>
+                    <p>Empowering Caraga's smallholder farmers through accessible, shared-truck logistics.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3">Contact Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Butuan City, Agusan del Norte</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> Farmer Hotline: 0917-123-4567</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> support@agriroute.ph</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white fw-bold mb-3">Follow Our Grassroots Journey</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-messenger"></i></a>
+                    </div>
+                    <p class="mt-3 small text-muted">Or tune in to local AM Radio for our weekly community updates.</p>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4">
+            <div class="text-center small">
+                &copy; 2026 AgriRoute Logistics. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
